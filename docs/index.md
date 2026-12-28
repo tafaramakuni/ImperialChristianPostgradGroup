@@ -10,7 +10,10 @@
 <img src="assets/SeniorCommonRoomICL_SKen.jpg" alt="SiteMap" style="width: 800px;"> <br>
 
 #### Term 2 (Spring) Session Dates:
++ Thu 21th February 2027, Session 1.*Location: Senior Common Room (SCR), South Kensington Campus.* <br>
++ Thu 18th February 2027, Session 2.*Location: Senior Common Room (SCR), South Kensington Campus.* <br>
 + Fri 26th February 2027, **Dr Edmund Michaelson**: 'All-In: Your Christian Career Guide - Fruitful Work'. **Location: South Kensington.** <br>
++ Thu 18th March 2027, Session 3.*Location: Senior Common Room (SCR), South Kensington Campus.* <br>
 
 #### Term 1 (Autumn) Session Dates:
 + Fri 2nd October 2026: Freshers Welcome: *Introductions & Testimonies*.*Location: Senior Common Room (SCR), South Kensington Campus.* <br>
@@ -20,7 +23,7 @@
 + Mon 9th November 2026: AI Panel Talk featuring **Dr Richard Gunton, Dr Tafara Makuni and Dr Hope Speirs.**  Location: Christ Church Kensington, London W8 5RQ. <br>
 + Thu 26th November 2026: Session 3: *How our Fields Point to Christ & Vice-Versa.*Location: Senior Common Room (SCR), South Kensington Campus.* <br>
 
-### Other Events
+### Associated Events
 #### Upcoming
 + [Fruitful Work: National Gathering, Fri/Sat 8-9th Jan 2027](https://fruitfulwork.org/national-gathering) <br>
 + [St Luke's Christ Church Chelsea (SLCC), 7:30PM Tue 26 Jan 2027; Newcomer’s Reception at St Luke’s Vestry](https://chelseaparish.org/)<br>
@@ -52,7 +55,7 @@ Fangyue (aka Nancy) is a trainee surgeon and a PhD researcher at Institute of Gl
 <br>
 Contact: fangyue.chen20@i******l.ac.uk <br>
 
-### Additional Resources
+## Additional Resources
 #### Church Services
 ##### Upcoming
 + [10/01/2027, 10:30 AM] Communion at Assistant St Luke's, Chelsea.
