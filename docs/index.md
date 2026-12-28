@@ -4,7 +4,7 @@
 -->
 <img src="assets/ICPG - Background - 2027.png" alt="Banner" style="width: 800px;"> <br>
 
-## Gatherings
+## Regular Gatherings
 #### Main Session Locations: [Senior Common Room (SCR), South Kensington Campus; Imperial College London, South Kensington.](https://www.imperial.ac.uk/events-and-hospitality/venues/sherfield-building/scr/) <br>
 #### Main Session Times: 18:15pm - 19:30pm 
 <img src="assets/SeniorCommonRoomICL_SKen.jpg" alt="SiteMap" style="width: 800px;"> <br>
