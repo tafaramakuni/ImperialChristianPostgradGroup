@@ -1,7 +1,4 @@
 # Imperial College London Christian Postgraduate Group (ICPG)
-<!--
-<img src="assets/ICPG Logo.jpg" alt="ICPG" style="width: 100px; height: 100px;"><br>
--->
 <img src="assets/ICPG - Background - 2027.png" alt="Banner" style="width: 800px;"> <br>
 
 ## Regular Gatherings
