@@ -22,7 +22,7 @@
 
 ## Associated Events
 #### Upcoming
-+ [Fruitful Work: National Gathering, Fri/Sat 8-9th Jan 2027](https://fruitfulwork.org/national-gathering) <br>
++ [Fruitful Work: National Gathering, Fri/Sat 8-9th Jan 2027. Speakers include Nicky Gumbel](https://fruitfulwork.org/national-gathering) <br>
 + [St Luke's Christ Church Chelsea (SLCC), 7:30PM Tue 26 Jan 2027; Newcomer’s Reception at St Luke’s Vestry](https://chelseaparish.org/)<br>
 + [Forming A Christian Mind: London Seminar, Wed 27th Jan 2027; Dr Michael Spence: 'Christianity, Pluralism and the Place of Epistemic Minorities in the Contemporary University'](https://formingachristianmind.org/london/)<br>
 + [Forming A Christian Mind: London Seminar, Sat 6th Mar 2027; Spring Conference 2027: 'Minds, Machines and the Maker: (Re)making the Human in a Digital Age'](https://formingachristianmind.org/london/)<br>
