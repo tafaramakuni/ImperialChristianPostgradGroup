@@ -2,7 +2,7 @@
 <!--
 <img src="assets/ICPG Logo.jpg" alt="ICPG" style="width: 100px; height: 100px;"><br>
 -->
-<img src="assets/Imperial_BG_With_Logo.jpg" alt="Banner" style="width: 800px;"> <br>
+<img src="assets/ICPG - Background - 2027.png" alt="Banner" style="width: 800px;"> <br>
 
 ## Gatherings
 #### Main Session Locations: [Senior Common Room (SCR), South Kensington Campus; Imperial College London, South Kensington.](https://www.imperial.ac.uk/events-and-hospitality/venues/sherfield-building/scr/) <br>
@@ -10,7 +10,7 @@
 <img src="assets/SeniorCommonRoomICL_SKen.jpg" alt="SiteMap" style="width: 800px;"> <br>
 
 #### Term 2 (Spring) Session Dates:
-+ Fri 20th November 2026, **Dr Edmund Michaelson**: 'All-In: Your Christian Career Guide - Fruitful Work'. **Location: Christ Church Kensington, London W8 5RQ.** <br>
++ Fri 26th February 2027, **Dr Edmund Michaelson**: 'All-In: Your Christian Career Guide - Fruitful Work'. **Location: South Kensington.** <br>
 
 #### Term 1 (Autumn) Session Dates:
 + Fri 2nd October 2026: Freshers Welcome: *Introductions & Testimonies*.*Location: Senior Common Room (SCR), South Kensington Campus.* <br>
