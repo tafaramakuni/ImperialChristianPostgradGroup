@@ -6,13 +6,13 @@
 #### Main Session Times: 18:15pm - 19:30pm 
 <img src="assets/Campus-Map-South-Kensington-With-Churches.jpg" alt="SiteMap" style="width: 1000px;"> <br>
 
-### Term 2 (Spring) Session Dates:
+#### Term 2 (Spring 2027) Session Dates:
 + Thu 21st January 2027, Session 1. *Location: Senior Common Room (SCR), South Kensington Campus.* <br>
 + Thu 18th February 2027, Session 2. *Location: Senior Common Room (SCR), South Kensington Campus.* <br>
 + Fri 26th February 2027, **Dr Edmund Michaelson**: 'All-In: Your Christian Career Guide - Fruitful Work'. <br>**Location: Room ____, South Kensington.** <br>
 + Thu 18th March 2027, Session 3. *Location: Senior Common Room (SCR), South Kensington Campus.* <br>
 
-### Term 1 (Autumn) Session Dates:
+#### Term 1 (Autumn 2026) Session Dates:
 + Fri 2nd October 2026: Freshers Welcome: *Introductions & Testimonies*.*Location: Senior Common Room (SCR), South Kensington Campus.* <br>
 + Thu 8th October 2026: Session 1: *Intro to IFES: Field-Christ & Vice-Versa. *Location: Senior Common Room (SCR), South Kensington Campus.* <br>
 + Fri 16th October 2026, **Dr Tafara Makuni**: 'Should Christian Scientists Fear AI?'.**Location: Christ Church Kensington, London W8 5RQ.** <br>
