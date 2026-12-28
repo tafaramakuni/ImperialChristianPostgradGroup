@@ -9,25 +9,28 @@
 #### Main Session Times: 18:15pm - 19:30pm 
 <img src="assets/SeniorCommonRoomICL_SKen.jpg" alt="SiteMap" style="width: 800px;"> <br>
 
-#### Term 1 Session Dates:
+#### Term 2 (Spring) Session Dates:
++ Fri 20th November 2026, **Dr Edmund Michaelson**: 'All-In: Your Christian Career Guide - Fruitful Work'. **Location: Christ Church Kensington, London W8 5RQ.** <br>
+
+#### Term 1 (Autumn) Session Dates:
 + Fri 2nd October 2026: Freshers Welcome: *Introductions & Testimonies*.*Location: Senior Common Room (SCR), South Kensington Campus.* <br>
 + Thu 8th October 2026: Session 1: *Intro to IFES: Field-Christ & Vice-Versa. *Location: Senior Common Room (SCR), South Kensington Campus.* <br>
 + Fri 16th October 2026, **Dr Tafara Makuni**: 'Should Christian Scientists Fear AI?'.**Location: Christ Church Kensington, London W8 5RQ.** <br>
 + Thu 5th November 2026: Session 2: *How our Fields Point to Christ & Vice-Versa. *Location: Senior Common Room (SCR), South Kensington Campus.* <br>
 + Mon 9th November 2026: AI Panel Talk featuring **Dr Richard Gunton, Dr Tafara Makuni and Dr Hope Speirs.**  Location: Christ Church Kensington, London W8 5RQ. <br>
-+ Fri 20th November 2026, **Dr Edmund Michaelson**: 'All-In: Your Christian Career Guide - Fruitful Work'. **Location: Christ Church Kensington, London W8 5RQ.** <br>
 + Thu 26th November 2026: Session 3: *How our Fields Point to Christ & Vice-Versa.*Location: Senior Common Room (SCR), South Kensington Campus.* <br>
-+ Thu 10th December 2026: End-of-Term Celebration *Praise and Worship. *Location: Senior Common Room (SCR), South Kensington Campus.* <br>
 
 ### Events
 #### Upcoming
 + [Fruitful Work: National Gathering, Fri/Sat 8-9th Jan 2027](https://fruitfulwork.org/national-gathering) <br>
++ [Forming A Christian Mind: London Seminar, Wed 27th Jan 2027; Dr Michael Spence: 'Christianity, Pluralism and the Place of Epistemic Minorities in the Contemporary University'](https://formingachristianmind.org/london/)<br>
++ [Forming A Christian Mind: London Seminar, Sat 6th Mar 2027; Spring Conference 2027: 'Minds, Machines and the Maker: (Re)making the Human in a Digital Age'](https://formingachristianmind.org/london/)<br>
 
 #### Previous
-+ [Fruitful Work: Book Launch, Tues 22nd Sept 2026](https://fruitfulwork.org/book-launch)<br>
-+ [Forming A Christian Mind: London Seminar, Weds 7th Oct 2026; How to Thrive as a Christian Postgrad](https://formingachristianmind.org/london/)<br>
-+ [Christian Vision, Digital Day 26, Thur 12th Nov 2026](https://www.cvglobal.co/en/digitalday/online-registration)<br>
-+ [Forming a Christian Mind, London Seminar, Thur 19th Nov 2026; Made in Whose Image? AI, Faith, and the Future of Being Human](https://formingachristianmind.org/london/)<br>
++ [Fruitful Work: Book Launch, Tue 22nd Sept 2026](https://fruitfulwork.org/book-launch)<br>
++ [Forming A Christian Mind: London Seminar, Wed 7th Oct 2026; How to Thrive as a Christian Postgrad](https://formingachristianmind.org/london/)<br>
++ [Christian Vision, Digital Day 26, Thu 12th Nov 2026](https://www.cvglobal.co/en/digitalday/online-registration)<br>
++ [Forming a Christian Mind, London Seminar, Thu 19th Nov 2026; Made in Whose Image? AI, Faith, and the Future of Being Human](https://formingachristianmind.org/london/)<br>
 
 
 ## Social Media
