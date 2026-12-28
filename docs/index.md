@@ -10,9 +10,9 @@
 <img src="assets/SeniorCommonRoomICL_SKen.jpg" alt="SiteMap" style="width: 800px;"> <br>
 
 #### Term 2 (Spring) Session Dates:
-+ Thu 21th January 2027, Session 1. *Location: Senior Common Room (SCR), South Kensington Campus.* <br>
++ Thu 21st January 2027, Session 1. *Location: Senior Common Room (SCR), South Kensington Campus.* <br>
 + Thu 18th February 2027, Session 2. *Location: Senior Common Room (SCR), South Kensington Campus.* <br>
-+ Fri 26th February 2027, **Dr Edmund Michaelson**: 'All-In: Your Christian Career Guide - Fruitful Work'. **Location: South Kensington.** <br>
++ Fri 26th February 2027, **Dr Edmund Michaelson**: 'All-In: Your Christian Career Guide - Fruitful Work'. **Location: Room ____, South Kensington.** <br>
 + Thu 18th March 2027, Session 3. *Location: Senior Common Room (SCR), South Kensington Campus.* <br>
 
 #### Term 1 (Autumn) Session Dates:
