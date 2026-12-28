@@ -68,9 +68,9 @@ Contact: fangyue.chen20@i******l.ac.uk <br>
 + [Sermon: 31/08/25. Christ as an Unblemished Bride by Dr Tafara E. Makuni](https://youtu.be/G5tOrx_P4yg)<br>
 
 ## Affiliated Churches and Organisations
-+ [Christ Church Kensington](https://www.christchurchkensington.com/)<br>
-+ [St Luke's Christ Church Chelsea](https://chelseaparish.org/)<br>
++ [Christ Church Kensington, Kensington](https://www.christchurchkensington.com/)<br>
++ [St Luke's Christ Church, Chelsea](https://chelseaparish.org/)<br>
 + [All Saints Goodmayes, Essex](https://allsaintsgoodmayes.org.uk/)<br>
-+ [Imperial College Christian Union](https://imperialcollegechristianunion.com/)<br>
-+ [Forming A Christian Mind](https://formingachristianmind.org/)<br>
++ [Imperial College Christian Union (ICCU)](https://imperialcollegechristianunion.com/)<br>
++ [Forming A Christian Mind (FACM)](https://formingachristianmind.org/)<br>
 + [Fruitful Work](https://fruitfulwork.org/)<br>
