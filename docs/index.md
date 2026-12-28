@@ -20,7 +20,7 @@
 + Mon 9th November 2026: AI Panel Talk featuring **Dr Richard Gunton, Dr Tafara Makuni and Dr Hope Speirs.**  Location: Christ Church Kensington, London W8 5RQ. <br>
 + Thu 26th November 2026: Session 3: *How our Fields Point to Christ & Vice-Versa.*Location: Senior Common Room (SCR), South Kensington Campus.* <br>
 
-## Other Events
+### Other Events
 #### Upcoming
 + [Fruitful Work: National Gathering, Fri/Sat 8-9th Jan 2027](https://fruitfulwork.org/national-gathering) <br>
 + [St Luke's Christ Church Chelsea (SLCC), 7:30PM Tue 26 Jan 2027; Newcomer’s Reception at St Luke’s Vestry](https://chelseaparish.org/)<br>
@@ -33,12 +33,10 @@
 + [Christian Vision, Digital Day 26, Thu 12th Nov 2026](https://www.cvglobal.co/en/digitalday/online-registration)<br>
 + [Forming a Christian Mind, London Seminar, Thu 19th Nov 2026; Made in Whose Image? AI, Faith, and the Future of Being Human](https://formingachristianmind.org/london/)<br>
 
-
 ## Social Media
 + [Instagram](https://www.instagram.com/imperialchristianpostgradgroup)<br>
 + [WhatsApp](https://chat.whatsapp.com/FvUIcdLEQlWBBeof7dLWkB)<br>
 + [Twitter](https://x.com/ICLChristianPGs)<br>
-
 
 ## Leaders 
 #### Leader: Tafara
@@ -55,10 +53,6 @@ Fangyue (aka Nancy) is a trainee surgeon and a PhD researcher at Institute of Gl
 Contact: fangyue.chen20@i******l.ac.uk <br>
 
 ### Additional Resources
-<!--
-#### Talks
-+ [Talk: Should Christian Scientists Fear AI? by Dr Tafara E. Makuni](https://youtu.be/TV1cMX5hWok)<br>
--->
 #### Church Services
 ##### Upcoming
 + [10/01/2027, 10:30 AM] Communion at Assistant St Luke's, Chelsea.
@@ -72,7 +66,7 @@ Contact: fangyue.chen20@i******l.ac.uk <br>
 + [Sermon: 15/03/26. The Courage to Trust God by Dr Tafara E. Makuni](https://youtu.be/sUp9-YSXRmo)<br>
 + [Sermon: 30/11/25. Awaiting the Return of Jesus by Dr Tafara E. Makuni](https://youtu.be/Iv_bYdA8KVA)<br>
 + [Sermon: 31/08/25. Christ as an Unblemished Bride by Dr Tafara E. Makuni](https://youtu.be/G5tOrx_P4yg)<br>
-+ 
+
 ## Affiliated Churches and Organisations
 + [Christ Church Kensington](https://www.christchurchkensington.com/)<br>
 + [St Luke's Christ Church Chelsea](https://chelseaparish.org/)<br>
