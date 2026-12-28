@@ -7,7 +7,7 @@
 ## Regular Gatherings
 #### Main Session Locations: [Senior Common Room (SCR), South Kensington Campus; Imperial College London, South Kensington.](https://www.imperial.ac.uk/events-and-hospitality/venues/sherfield-building/scr/) <br>
 #### Main Session Times: 18:15pm - 19:30pm 
-<img src="assets/SeniorCommonRoomICL_SKen.jpg" alt="SiteMap" style="width: 800px;"> <br>
+<img src="assets/Campus-Map-South-Kensington-With-Churches.jpg" alt="SiteMap" style="width: 800px;"> <br>
 
 #### Term 2 (Spring) Session Dates:
 + Thu 21st January 2027, Session 1. *Location: Senior Common Room (SCR), South Kensington Campus.* <br>
