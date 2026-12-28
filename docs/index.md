@@ -23,7 +23,7 @@
 + Mon 9th November 2026: AI Panel Talk featuring **Dr Richard Gunton, Dr Tafara Makuni and Dr Hope Speirs.**  Location: Christ Church Kensington, London W8 5RQ. <br>
 + Thu 26th November 2026: Session 3: *How our Fields Point to Christ & Vice-Versa.*Location: Senior Common Room (SCR), South Kensington Campus.* <br>
 
-### Associated Events
+## Associated Events
 #### Upcoming
 + [Fruitful Work: National Gathering, Fri/Sat 8-9th Jan 2027](https://fruitfulwork.org/national-gathering) <br>
 + [St Luke's Christ Church Chelsea (SLCC), 7:30PM Tue 26 Jan 2027; Newcomer’s Reception at St Luke’s Vestry](https://chelseaparish.org/)<br>
