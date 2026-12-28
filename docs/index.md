@@ -20,9 +20,10 @@
 + Mon 9th November 2026: AI Panel Talk featuring **Dr Richard Gunton, Dr Tafara Makuni and Dr Hope Speirs.**  Location: Christ Church Kensington, London W8 5RQ. <br>
 + Thu 26th November 2026: Session 3: *How our Fields Point to Christ & Vice-Versa.*Location: Senior Common Room (SCR), South Kensington Campus.* <br>
 
-### Events
+## Other Events
 #### Upcoming
 + [Fruitful Work: National Gathering, Fri/Sat 8-9th Jan 2027](https://fruitfulwork.org/national-gathering) <br>
++ [St Luke's Christ Church Chelsea (SLCC), 7:30PM Tue 26 Jan 2027; Newcomer’s Reception at St Luke’s Vestry](https://chelseaparish.org/)<br>
 + [Forming A Christian Mind: London Seminar, Wed 27th Jan 2027; Dr Michael Spence: 'Christianity, Pluralism and the Place of Epistemic Minorities in the Contemporary University'](https://formingachristianmind.org/london/)<br>
 + [Forming A Christian Mind: London Seminar, Sat 6th Mar 2027; Spring Conference 2027: 'Minds, Machines and the Maker: (Re)making the Human in a Digital Age'](https://formingachristianmind.org/london/)<br>
 
@@ -58,18 +59,24 @@ Contact: fangyue.chen20@i******l.ac.uk <br>
 #### Talks
 + [Talk: Should Christian Scientists Fear AI? by Dr Tafara E. Makuni](https://youtu.be/TV1cMX5hWok)<br>
 -->
-#### Sermons
-+ [Sermon: 31/08/25. Christ as an Unblemished Bride by Dr Tafara E. Makuni](https://youtu.be/G5tOrx_P4yg)<br>
-+ [Sermon: 30/11/25. Awaiting the Return of Jesus by Dr Tafara E. Makuni](https://youtu.be/Iv_bYdA8KVA)<br>
-+ [Sermon: 15/03/26. The Courage to Trust God by Dr Tafara E. Makuni](https://youtu.be/sUp9-YSXRmo)<br>
-+ [Sermon: 19/07/26. Living as Wheat Amongst the Weeds by Dr Tafara E. Makuni](https://youtu.be/d30FUbPpX9Y)<br>
+#### Church Services
+##### Upcoming
++ [10/01/2027, 10:30 AM] Communion at Assistant St Luke's, Chelsea.
++ [17/01/2027, 10:30 AM] Preaching at All Saints Goodmayes, Essex.
++ [21/02/2027, 10:30 AM] Communion at Assistant St Luke's, Chelsea.
++ [28/02/2027, 08:30 & 10:30 AM] Preaching at All Saints Goodmayes, Essex.
+
+##### Previous
 + [Sermon: 23/08/26. The Bedrock of Jesus Christ by Dr Tafara E. Makuni](https://youtu.be/xVD0NwoB1P4)<br>
-
-
++ [Sermon: 19/07/26. Living as Wheat Amongst the Weeds by Dr Tafara E. Makuni](https://youtu.be/d30FUbPpX9Y)<br>
++ [Sermon: 15/03/26. The Courage to Trust God by Dr Tafara E. Makuni](https://youtu.be/sUp9-YSXRmo)<br>
++ [Sermon: 30/11/25. Awaiting the Return of Jesus by Dr Tafara E. Makuni](https://youtu.be/Iv_bYdA8KVA)<br>
++ [Sermon: 31/08/25. Christ as an Unblemished Bride by Dr Tafara E. Makuni](https://youtu.be/G5tOrx_P4yg)<br>
++ 
 ## Affiliated Churches and Organisations
 + [Christ Church Kensington](https://www.christchurchkensington.com/)<br>
 + [St Luke's Christ Church Chelsea](https://chelseaparish.org/)<br>
-+ [All Saints Goodmayes](https://allsaintsgoodmayes.org.uk/)<br>
++ [All Saints Goodmayes, Essex](https://allsaintsgoodmayes.org.uk/)<br>
 + [Imperial College Christian Union](https://imperialcollegechristianunion.com/)<br>
 + [Forming A Christian Mind](https://formingachristianmind.org/)<br>
 + [Fruitful Work](https://fruitfulwork.org/)<br>
