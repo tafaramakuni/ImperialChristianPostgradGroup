@@ -34,12 +34,7 @@
 + [Forming a Christian Mind, London Seminar, Thu 19th Nov 2026; Made in Whose Image? AI, Faith, and the Future of Being Human](https://formingachristianmind.org/london/)<br>
 
 ## Social Media
-+ [Instagram](https://www.instagram.com/imperialchristianpostgradgroup)<br>
-+ [WhatsApp](https://chat.whatsapp.com/FvUIcdLEQlWBBeof7dLWkB)<br>
-+ [Twitter](https://x.com/ICLChristianPGs)<br>
-
-|[Instagram](https://www.instagram.com/imperialchristianpostgradgroup)|[WhatsApp](https://chat.whatsapp.com/FvUIcdLEQlWBBeof7dLWkB)|[Twitter / X](https://x.com/ICLChristianPGs)|
-| [[Instagram](https://www.instagram.com/imperialchristianpostgradgroup)](assets/qr-code-Instagram.png) | [WhatsApp QR code](assets/qr-code-WhatsApp.png) | [X QR code](assets/qr-code-X.png) |
+| [Instagram](https://www.instagram.com/imperialchristianpostgradgroup)] | [WhatsApp](https://chat.whatsapp.com/FvUIcdLEQlWBBeof7dLWkB) | [Twitter / X](https://x.com/ICLChristianPGs) |
 |---|---|---|
 | <img src="assets/qr-code-Instagram.png" alt="Instagram QR code" width="180"> | <img src="assets/qr-code-WhatsApp.png" alt="WhatsApp QR code" width="180"> | <img src="assets/qr-code-X.png" alt="X QR code" width="180"> |
 
