@@ -105,10 +105,13 @@ Contact: fangyue.chen20@i******l.ac.uk <br>
 ## Additional Resources
 #### Church Services
 ##### Upcoming
-+ [10/01/2027, 10:30 AM] Communion Assistant at St Luke's, Chelsea.
-+ [17/01/2027, 10:30 AM] Preaching (Family Service) at All Saints Goodmayes, Essex.
-+ [21/02/2027, 10:30 AM] Communion Assistant at St Luke's, Chelsea.
-+ [28/02/2027, 08:30 & 10:30 AM] Preaching (Family Service) at All Saints Goodmayes, Essex.
++ [10/01/2027, 10:30 AM] T Makuni - Communion Assistant at St Luke's (SLCC), Chelsea.
++ [17/01/2027, 10:30 AM] T Makuni - Preaching (Family Service) at All Saints Goodmayes (ASG), Essex.
++ [17/01/2027, 17:00 PM] T Makuni - Welcome Team at Christ Church Kensington (CCK), Kensington.
++ [14/02/2027, 17:00 PM] T Makuni - Welcome Team at Christ Church Kensington (CCK), Kensington.
++ [21/02/2027, 10:30 AM] T Makuni - Communion Assistant at St Luke's (SLCC), Chelsea.
++ [28/02/2027, 08:30 & 10:30 AM] T Makuni - Preaching (Family Service) at All Saints Goodmayes (ASG), Essex.
++ [14/03/2027, 17:00 PM] T Makuni - Welcome Team at Christ Church Kensington (CCK), Kensington.
 
 ##### Previous
 + [Sermon: 23/08/26. The Bedrock of Jesus Christ by Dr Tafara E. Makuni](https://youtu.be/xVD0NwoB1P4)<br>
