@@ -93,11 +93,12 @@
 ## Leaders 
 #### Leader: Tafara
 <img width="200" height="200" alt="Tafara" src="https://github.com/user-attachments/assets/10b57956-7a34-4ccc-9951-9476b3fcab03" /><br>
-Dr Tafara Estelle Makuni is Christian scientist currently pursuing a second AI-focused PhD at Imperial College London within the Structural Integrity and Health Monitoring Group, funded by CINEA and UKRI. She previously completed a PhD in Experimental Aerodynamics at University of Cambridge. With experience across academia, education and industry, including Rolls-Royce and MBDA UK, Tafara combines technical expertise with strong leadership, communication and problem-solving skills. <br>
-In addition to this, Tafara regularly serves as Communion Assistant and Reader at St Luke's Chelsea (SLCC), Lay Preacher at All Saints Goodmayes (ASG), and on the Welcome Team at Christ Church Kensington (CCK).
+Dr Tafara Estelle Makuni is Christian scientist currently pursuing a second AI-focused PhD at Imperial College London within the Structural Integrity and Health Monitoring Group, funded by CINEA and UKRI. She previously completed a PhD in Experimental Aerodynamics at University of Cambridge. With experience across academia, education and industry, including Rolls-Royce and MBDA UK, Tafara combines technical expertise with strong leadership, communication and problem-solving skills. 
+<br>
+In addition to this, Tafara regularly serves as Communion Assistant and Reader at St Luke's Chelsea (SLCC), Lay Preacher at All Saints Goodmayes (ASG) and is also on the Welcome Team at Christ Church Kensington (CCK).
 
 Contact: t.makuni23@i******l.ac.uk <br>
-Mobile: (+44)7794 513150
+Mobile: (+44)77*****150
 
 #### Co-Leader: Nancy
 <img src="assets/NancyProfilePicture.jpeg" alt="Nancy" style="width: 200px; height: 200px;"> <br>
@@ -106,11 +107,7 @@ Fangyue (aka Nancy) is a trainee surgeon and a PhD researcher at Institute of Gl
 In addition to this, Nancy regularly serves at Christ Church Kensington (CCK) on the Music Team and also the contact person for the Mission Partnership with Hope Church in South Africa.
 <br>
 Contact: fangyue.chen20@i******l.ac.uk <br>
-
-## Church Serving
-#### Tafara
-Tafara re
-### Nancy
+Mobile: (+44)75*****677
 
 <!--
 ## Additional Resources
