@@ -1,5 +1,5 @@
 # Imperial College London Christian Postgraduate Group (ICPG)
-<img src="assets/ICPG - Background - 2027.png" alt="Banner" style="width: 800px;"> <br>
+<img src="assets/ICPG - Background - 2027.png" alt="Banner" style="width: 1000px;"> <br>
 
 ## Regular Gatherings
 #### Main Session Locations: [Senior Common Room (SCR), South Kensington Campus; Imperial College London, South Kensington.](https://www.imperial.ac.uk/events-and-hospitality/venues/sherfield-building/scr/) <br>
