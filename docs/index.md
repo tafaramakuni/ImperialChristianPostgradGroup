@@ -92,6 +92,7 @@
 #### Leader: Tafara
 <img width="200" height="200" alt="Tafara" src="https://github.com/user-attachments/assets/10b57956-7a34-4ccc-9951-9476b3fcab03" /><br>
 Dr Tafara Estelle Makuni is Christian scientist currently pursuing a second AI-focused PhD at Imperial College London within the Structural Integrity and Health Monitoring Group, funded by CINEA and UKRI. She previously completed a PhD in Experimental Aerodynamics at University of Cambridge. With experience across academia, education and industry, including Rolls-Royce and MBDA UK, Tafara combines technical expertise with strong leadership, communication and problem-solving skills. <br>
+In addition to this, Tafara regularly serves as Communion Assistant and Reader at St Luke's Chelsea (SLCC), Lay Preacher at All Saints Goodmayes (ASG), and on the Welcome Team at Christ Church Kensington (CCK).
 
 Contact: t.makuni23@i******l.ac.uk <br>
 Mobile: (+44)7794 513150
@@ -100,8 +101,16 @@ Mobile: (+44)7794 513150
 <img src="assets/NancyProfilePicture.jpeg" alt="Nancy" style="width: 200px; height: 200px;"> <br>
 Fangyue (aka Nancy) is a trainee surgeon and a PhD researcher at Institute of Global Health Innovation at Imperial. She was born in China, and has been exploring the Christian faith ever since university times, until Jesus came and touched her heart when she first became a doctor in 2019. She loves music and has a faith-based Instagram channel @thegracefuldoctor. <br>
 <br>
+In addition to this, Nancy regularly serves at Christ Church Kensington (CCK) on the Music Team and also the contact person for the Mission Partnership with Hope Church in South Africa.
+<br>
 Contact: fangyue.chen20@i******l.ac.uk <br>
 
+## Church Serving
+#### Tafara
+Tafara re
+### Nancy
+
+<!--
 ## Additional Resources
 #### Church Services
 ##### Upcoming
@@ -119,6 +128,7 @@ Contact: fangyue.chen20@i******l.ac.uk <br>
 + [Sermon: 15/03/26. The Courage to Trust God by Dr Tafara E. Makuni](https://youtu.be/sUp9-YSXRmo)<br>
 + [Sermon: 30/11/25. Awaiting the Return of Jesus by Dr Tafara E. Makuni](https://youtu.be/Iv_bYdA8KVA)<br>
 + [Sermon: 31/08/25. Christ as an Unblemished Bride by Dr Tafara E. Makuni](https://youtu.be/G5tOrx_P4yg)<br>
+-->
 
 ## Affiliated Churches and Organisations
 + [Christ Church Kensington, Kensington](https://www.christchurchkensington.com/)<br>
