@@ -34,6 +34,7 @@
 + [Forming a Christian Mind, London Seminar, Thu 19th Nov 2026; Made in Whose Image? AI, Faith, and the Future of Being Human](https://formingachristianmind.org/london/)<br>
 
 ## Social Media
+
 <table style="border-collapse: collapse; border: none;">
   <tr>
     <td style="border: none; text-align: center;">
@@ -87,6 +88,7 @@
     </td>
   </tr>
 </table>
+
 
 ## Leaders 
 #### Leader: Tafara
