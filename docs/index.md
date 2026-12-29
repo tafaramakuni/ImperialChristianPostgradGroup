@@ -34,10 +34,30 @@
 + [Forming a Christian Mind, London Seminar, Thu 19th Nov 2026; Made in Whose Image? AI, Faith, and the Future of Being Human](https://formingachristianmind.org/london/)<br>
 
 ## Social Media
-| Link: [Instagram](https://www.instagram.com/imperialchristianpostgradgroup) | Link: [WhatsApp](https://chat.whatsapp.com/FvUIcdLEQlWBBeof7dLWkB) | Link: [Twitter / X](https://x.com/ICLChristianPGs) |
-|---|---|---|
-| <img src="assets/qr-code-Instagram.png" alt="Instagram QR code" width="180"> | <img src="assets/qr-code-WhatsApp.png" alt="WhatsApp QR code" width="180"> | <img src="assets/qr-code-X.png" alt="X QR code" width="180"> |
-
+<table style="border-collapse: collapse; border: none;">
+  <tr>
+    <td style="border: none; text-align: center;">
+      Link: <a href="https://www.instagram.com/imperialchristianpostgradgroup">Instagram</a>
+    </td>
+    <td style="border: none; text-align: center;">
+      Link: <a href="https://chat.whatsapp.com/FvUIcdLEQlWBBeof7dLWkB">WhatsApp</a>
+    </td>
+    <td style="border: none; text-align: center;">
+      Link: <a href="https://x.com/ICLChristianPGs">Twitter / X</a>
+    </td>
+  </tr>
+  <tr>
+    <td style="border: none; text-align: center;">
+      <img src="assets/qr-code-Instagram.png" alt="Instagram QR code" width="180">
+    </td>
+    <td style="border: none; text-align: center;">
+      <img src="assets/qr-code-WhatsApp.png" alt="WhatsApp QR code" width="180">
+    </td>
+    <td style="border: none; text-align: center;">
+      <img src="assets/qr-code-X.png" alt="X QR code" width="180">
+    </td>
+  </tr>
+</table>
 
 ## Leaders 
 #### Leader: Tafara
