@@ -38,6 +38,12 @@
 + [WhatsApp](https://chat.whatsapp.com/FvUIcdLEQlWBBeof7dLWkB)<br>
 + [Twitter](https://x.com/ICLChristianPGs)<br>
 
+|[Instagram](https://www.instagram.com/imperialchristianpostgradgroup)|[WhatsApp](https://chat.whatsapp.com/FvUIcdLEQlWBBeof7dLWkB)|[Twitter / X](https://x.com/ICLChristianPGs)|
+| [Instagram QR code](assets/qr-code-Instagram.png) | [WhatsApp QR code](assets/qr-code-WhatsApp.png) | [X QR code](assets/qr-code-X.png) |
+|---|---|---|
+| <img src="assets/qr-code-Instagram.png" alt="Instagram QR code" width="180"> | <img src="assets/qr-code-WhatsApp.png" alt="WhatsApp QR code" width="180"> | <img src="assets/qr-code-X.png" alt="X QR code" width="180"> |
+
+
 ## Leaders 
 #### Leader: Tafara
 <img width="200" height="200" alt="Tafara" src="https://github.com/user-attachments/assets/10b57956-7a34-4ccc-9951-9476b3fcab03" /><br>
