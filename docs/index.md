@@ -34,43 +34,56 @@
 + [Forming a Christian Mind, London Seminar, Thu 19th Nov 2026; Made in Whose Image? AI, Faith, and the Future of Being Human](https://formingachristianmind.org/london/)<br>
 
 ## Social Media
-
 <table style="border-collapse: collapse; border: none;">
   <tr>
     <td style="border: none; text-align: center;">
       Link:
       <a href="https://www.instagram.com/imperialchristianpostgradgroup"
          target="_blank"
-         rel="noopener noreferrer">
+         rel="noopener noreferrer"
+         onclick="window.open(this.href, '_blank'); return false;">
         Instagram
       </a>
     </td>
+
     <td style="border: none; text-align: center;">
       Link:
       <a href="https://chat.whatsapp.com/FvUIcdLEQlWBBeof7dLWkB"
          target="_blank"
-         rel="noopener noreferrer">
+         rel="noopener noreferrer"
+         onclick="window.open(this.href, '_blank'); return false;">
         WhatsApp
       </a>
     </td>
+
     <td style="border: none; text-align: center;">
       Link:
       <a href="https://x.com/ICLChristianPGs"
          target="_blank"
-         rel="noopener noreferrer">
+         rel="noopener noreferrer"
+         onclick="window.open(this.href, '_blank'); return false;">
         Twitter / X
       </a>
     </td>
   </tr>
+
   <tr>
     <td style="border: none; text-align: center;">
-      <img src="assets/qr-code-Instagram.png" alt="Instagram QR code" width="180">
+      <img src="assets/qr-code-Instagram.png"
+           alt="Instagram QR code"
+           width="180">
     </td>
+
     <td style="border: none; text-align: center;">
-      <img src="assets/qr-code-WhatsApp.png" alt="WhatsApp QR code" width="180">
+      <img src="assets/qr-code-WhatsApp.png"
+           alt="WhatsApp QR code"
+           width="180">
     </td>
+
     <td style="border: none; text-align: center;">
-      <img src="assets/qr-code-X.png" alt="X QR code" width="180">
+      <img src="assets/qr-code-X.png"
+           alt="X QR code"
+           width="180">
     </td>
   </tr>
 </table>
